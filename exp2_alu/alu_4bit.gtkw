@@ -1,0 +1,22 @@
+[dumpfile] "C:\Users\HomePC\Desktop\Verilog\verilog lab 1\exp2_alu\alu_4bit.vcd"
+[savefile] "C:\Users\HomePC\Desktop\Verilog\verilog lab 1\exp2_alu\alu_4bit.gtkw"
+[timestart] 0
+[size] 1860 560
+[pos] 15 15
+*-6.949482 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 210
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 220
+@28
+alu_4bit_tb.sel[1:0]
+alu_4bit_tb.sub
+alu_4bit_tb.cin
+alu_4bit_tb.a[3:0]
+alu_4bit_tb.b[3:0]
+alu_4bit_tb.f[3:0]
+alu_4bit_tb.cout
+alu_4bit_tb.zero
+alu_4bit_tb.overflow
+[pattern_trace] 1
+[pattern_trace] 0
