@@ -1,0 +1,9 @@
+VCD info: dumpfile sbn_cpu.vcd opened for output.
+Initial: Mem[8]=15, Mem[9]=7
+Time=55000 | PC=0 | IR=aa1 | ACC=0, Result=0
+Time=105000 | PC=1 | IR=a92 | ACC=0, Result=-7
+Time=155000 | PC=2 | IR=8a3 | ACC=15, Result=22
+Time=205000 | PC=3 | IR=cb3 | ACC=0, Result=-1
+Final: Mem[8]=22, Mem[9]=7, Mem[10]=-7
+Done!
+sbn_cpu_tb.v:46: $finish called at 215000 (1ps)

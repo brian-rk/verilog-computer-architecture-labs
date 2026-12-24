@@ -1,0 +1,27 @@
+[dumpfile] "C:\Users\HomePC\Desktop\Verilog\verilog lab 1\exp3_cpu_design\sbn_cpu.vcd"
+[savefile] "C:\Users\HomePC\Desktop\Verilog\verilog lab 1\exp3_cpu_design\sbn_cpu.gtkw"
+[timestart] 0
+[size] 1860 560
+[pos] 15 15
+*-7.916316 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 210
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 220
+@28
+sbn_cpu_tb.clk
+sbn_cpu_tb.reset
+@24
+sbn_cpu_tb.state[2:0]
+sbn_cpu_tb.pc[3:0]
+@22
+sbn_cpu_tb.ir[11:0]
+@24
+sbn_cpu_tb.mar[3:0]
+@420
+sbn_cpu_tb.acc[11:0]
+sbn_cpu_tb.mbr[11:0]
+@28
+sbn_cpu_tb.halted
+[pattern_trace] 1
+[pattern_trace] 0
