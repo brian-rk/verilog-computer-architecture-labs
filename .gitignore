@@ -1,0 +1,7 @@
+# generated simulation files
+*.vvp
+*.vcd
+
+# helper scripts and bundled zip (not needed in repo)
+scripts/
+*.zip
