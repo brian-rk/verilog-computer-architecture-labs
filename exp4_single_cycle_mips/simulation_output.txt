@@ -1,0 +1,19 @@
+VCD info: dumpfile single_cycle_mips.vcd opened for output.
+Time=12000 | PC=00000000 | Instr=2008000a | ALU=10 | RegW=1 MemW=0
+Time=16000 | PC=00000004 | Instr=20090006 | ALU=6 | RegW=1 MemW=0
+Time=26000 | PC=00000008 | Instr=01095020 | ALU=16 | RegW=1 MemW=0
+Time=36000 | PC=0000000c | Instr=01095822 | ALU=4 | RegW=1 MemW=0
+Time=46000 | PC=00000010 | Instr=01096024 | ALU=2 | RegW=1 MemW=0
+Time=56000 | PC=00000014 | Instr=01096825 | ALU=14 | RegW=1 MemW=0
+Time=66000 | PC=00000018 | Instr=0128702a | ALU=1 | RegW=1 MemW=0
+Time=76000 | PC=0000001c | Instr=ac0a0000 | ALU=0 | RegW=0 MemW=1
+Time=86000 | PC=00000020 | Instr=8c0f0000 | ALU=0 | RegW=1 MemW=0
+Time=96000 | PC=00000024 | Instr=11090001 | ALU=4 | RegW=0 MemW=0
+Time=106000 | PC=00000028 | Instr=114f0001 | ALU=0 | RegW=0 MemW=0
+Time=116000 | PC=00000030 | Instr=ac0d0004 | ALU=4 | RegW=0 MemW=1
+Time=126000 | PC=00000034 | Instr=0800000e | ALU=0 | RegW=0 MemW=0
+Time=136000 | PC=00000038 | Instr=21f00004 | ALU=20 | RegW=1 MemW=0
+Registers: t0=10, t1=6, t2=16, t3=4, t4=2, t5=14, t6=1, t7=16, s0=20
+Memory: Mem[0]=16, Mem[4]=14
+Done!
+single_cycle_mips_tb.v:56: $finish called at 146000 (1ps)
