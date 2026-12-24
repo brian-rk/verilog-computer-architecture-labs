@@ -1,0 +1,12 @@
+VCD info: dumpfile ripple_carry_adder.vcd opened for output.
+Time |  a    b   cin | sum  cout
+   0 | 0000 0000  0  | 0000  0
+10000 | 0011 0101  0  | 1000  0
+20000 | 0110 0111  0  | 1101  0
+30000 | 1111 0001  0  | 0000  1
+40000 | 1010 0101  1  | 0000  1
+50000 | 1100 0111  0  | 0011  1
+60000 | 1111 1111  0  | 1110  1
+70000 | 1111 1111  1  | 1111  1
+Done!
+ripple_carry_adder_tb.v:30: $finish called at 80000 (1ps)

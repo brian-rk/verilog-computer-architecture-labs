@@ -1,0 +1,21 @@
+[dumpfile] "C:\Users\HomePC\Desktop\Verilog\verilog lab 1\exp1_ripple_carry_adder\ripple_carry_adder.vcd"
+[savefile] "C:\Users\HomePC\Desktop\Verilog\verilog lab 1\exp1_ripple_carry_adder\ripple_carry_adder.gtkw"
+[timestart] 0
+[size] 1860 560
+[pos] 15 15
+*-6.490051 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 210
+[signals_width] 220
+[sst_expanded] 1
+[sst_vpaned_height] 220
+@28
+ripple_carry_adder_tb.a[3:0]
+ripple_carry_adder_tb.b[3:0]
+ripple_carry_adder_tb.cin
+ripple_carry_adder_tb.DUT.c1
+ripple_carry_adder_tb.DUT.c2
+ripple_carry_adder_tb.DUT.c3
+ripple_carry_adder_tb.sum[3:0]
+ripple_carry_adder_tb.cout
+[pattern_trace] 1
+[pattern_trace] 0
